@@ -13,3 +13,4 @@ def conectar_api():
         raise ValueError("ERRO DE SEGURANÇA: Token não encontrado!")
 
     return "Conexão Estabelecida com Sucesso!"
+# Alteracao para testar o pipeline CI
